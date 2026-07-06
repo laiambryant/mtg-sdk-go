@@ -1,4 +1,4 @@
-# MTG SDK Go
+# MTG Go SDK
 
 A Go SDK for the [Magic: The Gathering API](https://docs.magicthegathering.io).
 
